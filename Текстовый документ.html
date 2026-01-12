@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СТО АмировМ</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Плавная анимация при наведении карточек */
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    /* Плавная анимация кнопок */
+    .btn {
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-gray-100">
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center justify-center bg-gradient-to-b from-gray-900 to-gray-800 text-white px-4">
+    <div class="text-center">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">СТО АмировМ</h1>
+      <p class="text-lg md:text-2xl mb-8 text-gray-300">
+        Профессиональный ремонт Lada Largus
+         · Ходовой · Двигателя
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4 mb-4">
+        <a href="#contacts" class="btn bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-3 rounded-lg font-semibold">
+          Позвонить
+        </a>
+        <a href="#contacts" class="btn bg-green-600 hover:bg-green-500 text-white px-6 py-3 rounded-lg font-semibold">
+          Записаться
+        </a>
+      </div>
+      <a href="#about" class="text-indigo-400 hover:underline mt-2 inline-block">
+        Узнать больше
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 sm:py-20 bg-gray-900 px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6 text-white">О сервисе</h2>
+      <p class="text-gray-300 text-lg leading-relaxed">
+        Более 15 лет опыта в ремонте автомобилей Lada Largus. Работаем по заводским регламентам,
+        уделяем внимание безопасности и надежности. Основные направления — двигатели, ходовая часть и электроника.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-16 sm:py-20 bg-gray-850 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12 text-white">Наши услуги</h2>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div class="card bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-xl">
+          <h3 class="text-xl font-semibold mb-3 text-white">Ремонт двигателя</h3>
+          <p class="text-gray-300">
+            Диагностика и капитальный ремонт двигателей всех моделей Lada Largus.
+          </p>
+        </div>
+
+        <div class="card bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-xl">
+          <h3 class="text-xl font-semibold mb-3 text-white">Ходовая часть</h3>
+          <p class="text-gray-300">
+            Ремонт подвески, тормозной системы, рулевого управления и амортизаторов.
+          </p>
+        </div>
+
+        <div class="card bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-xl">
+          <h3 class="text-xl font-semibold mb-3 text-white">Электроника и диагностика</h3>
+          <p class="text-gray-300">
+            Полная диагностика электрооборудования и ремонт систем автомобиля.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacts -->
+  <section id="contacts" class="py-16 sm:py-20 bg-gray-900 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6 text-white">Контакты</h2>
+      <p class="text-gray-300 mb-8 text-lg">
+        Свяжитесь с нами удобным способом или приезжайте в сервис.
+      </p>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-4 mb-4">
+        <a href="tel:+79001234567" class="btn bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-3 rounded-lg font-semibold">
+          Позвонить
+        </a>
+        <a href="https://t.me/amirovservice" target="_blank" class="btn bg-green-600 hover:bg-green-500 text-white px-6 py-3 rounded-lg font-semibold">
+          Записаться
+        </a>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-6 mt-4">
+        <a href="mailto:amirov@mail.com" class="text-indigo-400 font-semibold hover:underline">
+          amirov@mail.com
+        </a>
+        <a href="tel:+79001234567" class="text-indigo-400 font-semibold hover:underline">
+          +7 (900) 123-45-67
+        </a>
+        <a href="https://t.me/amirovservice" target="_blank" class="text-indigo-400 font-semibold hover:underline">
+          Telegram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 text-center text-gray-400 bg-gray-850">
+    © 2010-2026 СТО АмировМ. Все права защищены.
+  </footer>
+
+</body>
+</html>
